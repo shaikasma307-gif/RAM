@@ -1,0 +1,10 @@
+RAM Simulation Expected Output
+
+Address 00 -> Data A5
+Address 01 -> Data 3C
+Address 10 -> Data F0
+
+Expected Read Results:
+Address = 00, Data_Out = A5
+Address = 01, Data_Out = 3C
+Address = 10, Data_Out = F0
